@@ -1,5 +1,23 @@
 [
   {
+    "name": "守望英雄（王国保卫战）",
+    "icon": "http://oss.lizisy.com/data/upload/game/20261210/6b1a761b25d91.png",
+    "tags": [
+      "最新上架"
+    ],
+    "desc": "守望英雄（王国保卫战），最新上架热门游戏，快来体验！",
+    "url": "https://www.lizisy.com/wg/426/21470.html"
+  },
+  {
+    "name": "迷失星球（0.05送超蓝贝吉特）（龙珠）",
+    "icon": "http://oss.lizisy.com/data/upload/game/20261210/6b1a766cb96fa.png",
+    "tags": [
+      "最新上架"
+    ],
+    "desc": "迷失星球（0.05送超蓝贝吉特）（龙珠），最新上架热门游戏，快来体验！",
+    "url": "https://www.lizisy.com/wg/426/21488.html"
+  },
+  {
     "name": "星球小队",
     "icon": "http://oss.lizisy.com/data/upload/game/20261209/6b192663e3eb2.png",
     "tags": [
@@ -25,23 +43,5 @@
     ],
     "desc": "勇闯女巫塔（0.1折天天送6480），最新上架热门游戏，快来体验！",
     "url": "https://www.lizisy.com/wg/426/21479.html"
-  },
-  {
-    "name": "光之契约（0.1折免费版天天送3280）免费版",
-    "icon": "http://oss.lizisy.com/data/upload/game/20261208/6b17cfc6330e2.png",
-    "tags": [
-      "最新上架"
-    ],
-    "desc": "光之契约（0.1折免费版天天送3280）免费版，最新上架热门游戏，快来体验！",
-    "url": "https://www.lizisy.com/wg/426/21457.html"
-  },
-  {
-    "name": "纯白和弦（0.05折10000免费版）免费版",
-    "icon": "http://oss.lizisy.com/data/upload/game/20261207/6b168863bbace.png",
-    "tags": [
-      "最新上架"
-    ],
-    "desc": "纯白和弦（0.05折10000免费版）免费版，最新上架热门游戏，快来体验！",
-    "url": "https://www.lizisy.com/wg/426/21458.html"
   }
 ]
