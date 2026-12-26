@@ -1,5 +1,41 @@
 [
   {
+    "name": "魔灵幻想（0.1折版本）",
+    "icon": "http://oss.lizisy.com/data/upload/game/20261225/6b2e3e4f14fee.png",
+    "tags": [
+      "最新上架"
+    ],
+    "desc": "魔灵幻想（0.1折版本），最新上架热门游戏，快来体验！",
+    "url": "https://www.lizisy.com/wg/426/21501.html"
+  },
+  {
+    "name": "王者对决（送200免费版）免费版",
+    "icon": "http://oss.lizisy.com/data/upload/game/20261225/6b2e3eaf173ac.png",
+    "tags": [
+      "最新上架"
+    ],
+    "desc": "王者对决（送200免费版）免费版，最新上架热门游戏，快来体验！",
+    "url": "https://www.lizisy.com/wg/426/21473.html"
+  },
+  {
+    "name": "萌战天下（吃鸡冰雪1折1000免费版）免费版",
+    "icon": "http://oss.lizisy.com/upload/operator/20261127/e2ba627986ca5eab9fa1d50077ab3f14.png",
+    "tags": [
+      "最新上架"
+    ],
+    "desc": "萌战天下（吃鸡冰雪1折1000免费版）免费版，最新上架热门游戏，快来体验！",
+    "url": "https://www.lizisy.com/wg/426/21461.html"
+  },
+  {
+    "name": "远征将士（0.1折买断版）",
+    "icon": "http://oss.lizisy.com/data/upload/game/20261225/6b2e3e750f7d3.png",
+    "tags": [
+      "最新上架"
+    ],
+    "desc": "远征将士（0.1折买断版），最新上架热门游戏，快来体验！",
+    "url": "https://www.lizisy.com/wg/426/21528.html"
+  },
+  {
     "name": "阿尔米娅赞歌（0.05折龙神降世）",
     "icon": "http://oss.lizisy.com/data/upload/game/20261224/6b2ce6656e834.png",
     "tags": [
@@ -7,41 +43,5 @@
     ],
     "desc": "阿尔米娅赞歌（0.05折龙神降世），最新上架热门游戏，快来体验！",
     "url": "https://www.lizisy.com/wg/426/21507.html"
-  },
-  {
-    "name": "冒险传奇（勇闯艾泽拉斯）",
-    "icon": "http://oss.lizisy.com/upload/operator/20261222/6b5dd03b56a13efe10be1bf34680c4c9.png",
-    "tags": [
-      "最新上架"
-    ],
-    "desc": "冒险传奇（勇闯艾泽拉斯），最新上架热门游戏，快来体验！",
-    "url": "https://www.lizisy.com/wg/426/21508.html"
-  },
-  {
-    "name": "乱世逐鹿（0.1折问鼎中原）",
-    "icon": "http://oss.lizisy.com/data/upload/game/20261224/6b2ce68d1e593.png",
-    "tags": [
-      "最新上架"
-    ],
-    "desc": "乱世逐鹿（0.1折问鼎中原），最新上架热门游戏，快来体验！",
-    "url": "https://www.lizisy.com/wg/426/21492.html"
-  },
-  {
-    "name": "勇者之途（3.5折自走棋对决）",
-    "icon": "http://oss.lizisy.com/upload/operator/20261215/cf3e49bd56948862aaebf0822dcbd3bb.png",
-    "tags": [
-      "最新上架"
-    ],
-    "desc": "勇者之途（3.5折自走棋对决），最新上架热门游戏，快来体验！",
-    "url": "https://www.lizisy.com/wg/426/21464.html"
-  },
-  {
-    "name": "凌云记（0.05折圣诞买断版）",
-    "icon": "http://oss.lizisy.com/upload/operator/20261222/9b1d4d19136211de5880e5a7bf76b5b2.gif",
-    "tags": [
-      "最新上架"
-    ],
-    "desc": "凌云记（0.05折圣诞买断版），最新上架热门游戏，快来体验！",
-    "url": "https://www.lizisy.com/wg/426/21519.html"
   }
 ]
